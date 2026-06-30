@@ -1,0 +1,150 @@
+.overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.overview-image-wrapper {
+  position: relative;
+}
+
+.overview-image {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: var(--radius-image);
+  box-shadow: var(--shadow-xl);
+  position: relative;
+  z-index: 1;
+}
+
+.overview-image-accent {
+  position: absolute;
+  top: -16px;
+  left: -16px;
+  width: 100%;
+  height: 100%;
+  border: 2px solid var(--primary);
+  border-radius: calc(var(--radius-image) + 4px);
+  opacity: 0.15;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.overview-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.overview-text {
+  font-size: 1rem;
+  color: var(--gray);
+  line-height: 1.7;
+}
+
+.overview-boxes {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.overview-box {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 18px 20px;
+  background: var(--light-blue);
+  border-radius: 16px;
+}
+
+.overview-box-icon {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 12px;
+  background: var(--primary);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.overview-box-title {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.overview-box-text {
+  font-size: 0.85rem;
+  color: var(--gray);
+  line-height: 1.5;
+}
+
+.overview-principles {
+  padding: 0;
+}
+
+.overview-principles-title {
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.overview-principle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--gray);
+  margin-bottom: 8px;
+}
+
+@media (max-width: 968px) {
+  .overview-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .overview-image {
+    height: 320px;
+  }
+  .overview-content {
+    text-align: center;
+    align-items: center;
+  }
+  .overview-box {
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .overview-image {
+    height: 220px;
+  }
+  .overview-image-accent {
+    display: none;
+  }
+  .overview-box {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 16px;
+  }
+  .overview-box-icon {
+    margin-bottom: 8px;
+  }
+  .overview-text {
+    font-size: 0.9rem;
+  }
+  .overview-principle {
+    font-size: 0.82rem;
+  }
+}

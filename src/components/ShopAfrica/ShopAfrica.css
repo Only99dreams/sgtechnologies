@@ -1,0 +1,109 @@
+.shopafrica-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.shopafrica-header .section-subtitle {
+  margin: 0 auto;
+}
+
+.shopafrica-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.shopafrica-image-wrapper {
+  position: relative;
+}
+
+.shopafrica-image {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: var(--radius-image);
+  box-shadow: var(--shadow-xl);
+}
+
+.shopafrica-info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.shopafrica-description {
+  font-size: 1rem;
+  color: var(--gray);
+  line-height: 1.7;
+}
+
+.shopafrica-features {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.shopafrica-feature {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 16px 18px;
+  background: rgba(11, 95, 255, 0.04);
+  border-radius: 14px;
+  border: 1px solid rgba(11, 95, 255, 0.06);
+}
+
+.shopafrica-feature-icon {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 12px;
+  background: var(--primary);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.shopafrica-feature h4 {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+
+.shopafrica-feature p {
+  font-size: 0.85rem;
+  color: var(--gray);
+  line-height: 1.5;
+}
+
+@media (max-width: 968px) {
+  .shopafrica-content {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .shopafrica-image {
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .shopafrica-image {
+    height: 220px;
+  }
+  .shopafrica-feature {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 14px;
+  }
+  .shopafrica-description {
+    font-size: 0.9rem;
+    text-align: center;
+  }
+}
